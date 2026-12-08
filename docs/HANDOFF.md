@@ -1,6 +1,14 @@
 # Continuidade — sites de hamburguerias
 
-Atualizado em 12/10/2026. Repositório local: `C:\Sites de hamburgers\site-teste-hamburger-`.
+Atualizado em 07/12/2026. Repositório local: `C:\Sites de hamburgers\site-teste-hamburger-`.
+
+## Envio do acabamento — 07/12/2026
+
+Usuário autorizou commit e push do acabamento abaixo na branch `codex/bigus-recuperacao`, sem force push. Build revalidado com acesso às fontes Google. O envio inclui somente o CSS do hero independente e este HANDOFF. A confirmação do deploy Vercel depende de autorização da equipe na conexão (consulta retornou 403); não considerar o deploy confirmado apenas pelo push. O registro de pendência de outubro abaixo descreve o estado anterior a este envio.
+
+## Acabamento do hero Red Hot — 12/10/2026
+
+O usuário confirmou que conseguiu publicar na Vercel. A pedido dele, a versão independente `red-hot/` recebeu uma máscara em degradê na borda inferior do hero, suavizando o encontro com o fundo escuro da seção seguinte. Alteração restrita a `red-hot/app/demo.module.css`; vídeos, conteúdo, Me Poupa e Bigu’s preservados. Build aprovado, quatro testes de deploy aprovados e conferência visual desktop/mobile realizada no preview local da porta 3016. Este ajuste e este registro ainda não foram commitados nem enviados ao GitHub; não presumir que já estejam na Vercel.
 
 ## Recuperação completa — 12/10/2026
 

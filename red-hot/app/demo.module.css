@@ -612,6 +612,12 @@
 .redHot .headerCta span, .redHot .primaryButton span, .redHot .darkButton span { display: none; }
 .redHot .hero { background: #111; }
 .redHot .heroWithVideo::after { background: linear-gradient(90deg, #111 0%, rgb(17 17 17 / 85%) 30%, rgb(17 17 17 / 12%) 65%, transparent 100%); }
+.redHot .heroBackdrop {
+  /* Fade the media itself so the poster and video meet the next section identically. */
+  --hero-fade-depth: clamp(72px, 12vw, 160px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - var(--hero-fade-depth)), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - var(--hero-fade-depth)), transparent 100%);
+}
 .redHot .hero h1 { max-width: 580px; font-size: clamp(54px, 6.4vw, 82px); line-height: 1.02; letter-spacing: -.018em; }
 .redHot .kicker { margin-bottom: 20px; color: #fff; font-size: 13px; font-weight: 500; }
 .redHot .kicker span { display: none; }
